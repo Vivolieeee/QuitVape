@@ -1,0 +1,11 @@
+
+.env
+
+.venv/
+venv/
+
+quit_bot.db
+
+.idea/
+__pycache__/
+*.pyc
